@@ -14,4 +14,9 @@ public class Son extends Parent{
 		
 	}
 
+	@Override
+	void normal() {
+		super.normal();
+		System.out.println("I am in son class");
+	} //we can also override the normal method
 }
