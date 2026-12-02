@@ -2,7 +2,7 @@ package interfaces;
 
 public class NiceCar {
 
-	private Engine engine;
+	private Engine engine = new PowerEngine();
 	private Media mediaPlayer = new CDPlayer();
 	private Engine ElectricEngine = new ElectricEngine();
 	
