@@ -21,4 +21,10 @@ public abstract class Parent {
 	void normal() {
 		System.out.println("Normal method is being used in abstract class");
 	}
+	
+	final void addition() {
+		int a = 182;
+		int b = 19;
+		System.out.println(a+b);
+	}
 }

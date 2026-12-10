@@ -10,5 +10,7 @@ public class Main {
 		Parent.greetings();
 		son.normal();
 		
+		son.addition();
+		
 	}
 }
