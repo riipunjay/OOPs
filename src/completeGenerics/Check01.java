@@ -40,6 +40,9 @@ public class Check01 {
 		Pair<Integer, String> pair = new Pair(1999, "Ripunjay");
 		System.out.println(pair.getKey());
 		System.out.println(pair.getValue());
+		
+		//We used Pair and Box to make Generic class
+		
 	}
 
 }
